@@ -116,11 +116,11 @@ dind:
     gcDefaultKeepStorage: "5GB"
     maxConcurrentUploads: 8
 
-  # Tự động dọn dẹp các cache và image không dùng định kỳ
+  # Tự động dọn dẹp các cache và image không dùng định kỳ (24h/lần để tránh quét ngầm lúc đang build)
   autoPrune:
     enabled: true
-    intervalSeconds: 1800 # 30 phút dọn một lần
-    filterUntil: "30m"    # Xóa các image/cache cũ hơn 30 phút
+    intervalSeconds: 86400 # 24 giờ dọn một lần
+    filterUntil: "24h"     # Xóa các image/cache cũ hơn 24 giờ
 
   resources:
     requests:
@@ -129,7 +129,7 @@ dind:
       ephemeral-storage: "2Gi"
     limits:
       cpu: "3000m"
-      memory: "4Gi"
+      memory: "6Gi"
       ephemeral-storage: "10Gi"
 
   extraEnv: []

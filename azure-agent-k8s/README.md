@@ -125,7 +125,7 @@ steps:
 | `agent.resources` | *500m/512Mi - 2000m/2Gi* | Giới hạn CPU / RAM cho Agent |
 | `dind.enabled` | `true` | Bật/tắt Docker-in-Docker sidecar |
 | `dind.autoPrune.enabled` | `true` | Bật/tắt dọn dẹp cache Docker thừa định kỳ |
-| `dind.autoPrune.intervalSeconds` | `1800` | Chu kỳ tự dọn dẹp (giây) |
+| `dind.autoPrune.intervalSeconds` | `86400` | Chu kỳ tự dọn dẹp (giây) |
 | `kubeconfig.enabled` | `true` | Mount secret Kubeconfig vào container để deploy K8s |
 | `kubeconfig.secretName` | `kubeconfig` | Tên Kubernetes Secret chứa Kubeconfig |
 | `nightlyRestart.enabled` | `true` | Bật/tắt CronJob restart pod ban đêm |
